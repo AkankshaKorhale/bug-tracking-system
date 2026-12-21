@@ -223,6 +223,7 @@ The backend provides REST APIs to manage bug records.
 | GET | `/api/bugs/:id` | Get a bug by ID |
 | PUT | `/api/bugs/:id` | Update a bug |
 | DELETE | `/api/bugs/:id` | Delete a bug |
+|PATCH	| `/api/bugs/:id`  |Partially update a bug | 
 
 ### HTTP Status Codes
 
@@ -241,19 +242,19 @@ The following screenshots demonstrate the main application interfaces.
 
 ### Dashboard
 
-![Dashboard](docs/screenshots/dashboard.png.png)
+![Dashboard](docs/screenshots/dashboard.png)
 
 ### Bug List
 
-![Bug List](docs/screenshots/bug-list.png.png)
+![Bug List](docs/screenshots/bug-list.png)
 
 ### Report a Bug
 
-![Report a Bug](docs/screenshots/report-bug.png.png)
+![Report a Bug](docs/screenshots/report-bug.png)
 
 ### Bug Details
 
-![Bug Details](docs/screenshots/bug-details.png.png)
+![Bug Details](docs/screenshots/bug-details.png)
 
 ## 12. Testing
 
@@ -275,7 +276,7 @@ Mark each test as completed only after actually testing it.
 
 ## 13. Code0 AI-Assisted Development
 
-The project documentation includes `docs/CODE0_USAGE_LOG.md` to record development activities involving Code0.
+The project documentation includes `docs/code0-usage.md` to record development activities involving Code0.
 
 The log should contain:
 
